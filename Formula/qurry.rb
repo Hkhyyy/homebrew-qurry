@@ -1,24 +1,24 @@
 class Qurry < Formula
   desc "Free DataGrip alternative: terminal UI and MCP server for PostgreSQL, MySQL and Redis"
   homepage "https://github.com/Hkhyyy/qurry"
-  version "0.3.5"
+  version "0.3.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.5/qurry-cli_0.3.5_aarch64-apple-darwin.tar.gz"
-      sha256 "ef8afa8608f1368bae8b988bc4eea2c739efeb9b2dfadb804bb1ff1f107294a1"
+      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.6/qurry-cli_0.3.6_aarch64-apple-darwin.tar.gz"
+      sha256 "72da8c0e2ed084cedf7282dee8391af4e9351daf17a2397b2f4b8156d061c912"
     end
     on_intel do
-      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.5/qurry-cli_0.3.5_x86_64-apple-darwin.tar.gz"
-      sha256 "188a9faf115c4b25f572f4d4341a1fe44e7bc0bbd8243b75924298770f10e5a8"
+      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.6/qurry-cli_0.3.6_x86_64-apple-darwin.tar.gz"
+      sha256 "4fb612016c3524866295827a702292057554b9b8fc5814ab4387678c31b4c327"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.5/qurry-cli_0.3.5_x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c18d89429123fc273b349052c11a25a6543c00feb4d3a88c0698d576a37db6c0"
+      url "https://github.com/Hkhyyy/qurry/releases/download/v0.3.6/qurry-cli_0.3.6_x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a3d166b020d4dd09211465b8ef8487a6f901bb921d8fe34bce241d8ef016d7f6"
     end
   end
 
